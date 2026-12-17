@@ -1,0 +1,6 @@
+{
+  "name": "Buku Induk Digital MA Banu Hasyim",
+  "description": "Buku Induk Siswa Digital untuk MA Banu Hasyim dengan dasbor modern, multi-user, dan pencatatan komprehensif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
